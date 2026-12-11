@@ -1,0 +1,6 @@
+[
+  { "name": "1-pass-encounter.jpg", "query": "?shot=cover&seed=40", "shows": "region 4 of 9, a snow lynx and its pack, the encounter card open" },
+  { "name": "2-ordinary-beast.jpg", "query": "?shot=play&seed=15", "shows": "region 5 of 9, a beast quest, a chasm at the elbow" },
+  { "name": "3-return-changed.jpg", "query": "?shot=return&seed=49", "shows": "the relic in hand, and the pass changed on the way back" },
+  { "name": "4-run-report.jpg", "query": "?shot=end&seed=37", "shows": "death ends the run, and the run reports its outcome" }
+]

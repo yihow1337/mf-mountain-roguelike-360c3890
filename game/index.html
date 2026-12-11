@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — an ASCII roguelike of one mountain pass</title>
+<meta name="viewport" content="width=1280, initial-scale=1">
+<meta name="description" content="An original ASCII roguelike: one adventurer crosses a seeded mountain pass of nine connected regions, one keyboard turn at a time. Each seed sets one quest, a true clue points the way, the gear you find gates the danger, and the pass changes behind you.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #140c1c;
+    color: #deeed6;
+    overflow: hidden;
+    font-family: "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace;
+  }
+  #pass {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    transform-origin: top left;
+    background: #140c1c;
+  }
+  noscript p {
+    padding: 2rem;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  a { color: #dad45e; }
+</style>
+</head>
+<body>
+<canvas id="pass" width="1280" height="720" aria-label="The mountain pass, drawn in ASCII"></canvas>
+<noscript>
+  <p>
+    <strong>When the Mountain Calls</strong> is a keyboard roguelike drawn in ASCII on a canvas, so it needs
+    JavaScript switched on. Nothing is loaded over the network: the whole game is the files in this folder.
+    Art credit: colours are DawnBringer 16, a free palette by DawnBringer (<a href="https://lospec.com/palette-list/dawnbringer-16">lospec.com</a>);
+    every glyph, map and panel is drawn in code by <code>src/draw.js</code>.
+  </p>
+</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
